@@ -1682,7 +1682,7 @@
 </span></code></pre></div></p>
 <p><strong>4. 烧录</strong></p>
 <p>手动执行命令
-<div class="language-bash highlight"><span class="filename">位于build目录下</span><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;adapter speed 5000&quot;</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;program src/rp2040-freertos-template.elf verify reset exit&quot;</span>
+<div class="language-bash highlight"><span class="filename">位于build目录下</span><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">"adapter speed 5000"</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">"program src/rp2040-freertos-template.elf verify reset exit"</span>
 </span></code></pre></div></p>
 <p>或使用自动部署脚本，仅linux平台
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>./scripts/deploy.sh
@@ -1737,10 +1737,10 @@
 <p>Windows 用户可右键 uf2 文件选择发送到 RPI-RP2</p>
 </div>
 <h3 id="openocd">openocd</h3>
-<p><div class="language-shell highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;adapter speed 5000&quot;</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;program src/rp2040-freertos-template.elf verify reset exit&quot;</span>
+<p><div class="language-shell highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">"adapter speed 5000"</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">"program src/rp2040-freertos-template.elf verify reset exit"</span>
 </span></code></pre></div>
 program后面跟的参数是需要烧录的elf文件，当然也可以烧录bin文件，方式如下
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;adapter speed 10000&quot;</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;program src/rp2040-freertos-template.bin verify reset exit 0x10000000&quot;</span>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">"adapter speed 10000"</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">"program src/rp2040-freertos-template.bin verify reset exit 0x10000000"</span>
 </span></code></pre></div>
 写入到<code>0x10000000</code>处地址，也就是rp2040映射Flash的地方</p>
 <p>如何制作一个picoprobe（debugprobe）调试器，可以参考<a href="/docs/get-started/固件烧录/#debugprobe">这个章节</a></p>
@@ -1804,7 +1804,7 @@ program后面跟的参数是需要烧录的elf文件，当然也可以烧录bin�
 </span><span id="__span-24-7"><a id="__codelineno-24-7" name="__codelineno-24-7" href="#__codelineno-24-7"></a><span class="nb">set</span><span class="p">(</span><span class="s">LCD_DRV_USE_1P5623</span><span class="w">  </span><span class="s">0</span><span class="p">)</span>
 </span></code></pre></div>
 <h4 id="buffer">设置显示buffer大小</h4>
-<div class="language-cmake highlight"><span class="filename">src/CMakeLists.txt</span><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="nb">math</span><span class="p">(</span><span class="s">EXPR</span><span class="w"> </span><span class="s">MY_DISP_BUF_SIZE</span><span class="w"> </span><span class="s2">&quot;${LCD_HOR_RES} * ${LCD_VER_RES} / 10&quot;</span><span class="p">)</span>
+<div class="language-cmake highlight"><span class="filename">src/CMakeLists.txt</span><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="nb">math</span><span class="p">(</span><span class="s">EXPR</span><span class="w"> </span><span class="s">MY_DISP_BUF_SIZE</span><span class="w"> </span><span class="s2">"${LCD_HOR_RES} * ${LCD_VER_RES} / 10"</span><span class="p">)</span>
 </span></code></pre></div>
 <h3 id="_6">选择触摸驱动</h3>
 <div class="language-cmake highlight"><span class="filename">src/CMakeLists.txt</span><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="c"># Input device driver type</span>

@@ -1484,7 +1484,7 @@
 Pico也需要连接电源。</p>
 </div>
 <p>连接完成之后 ，使用如下命令烧录固件至Pico，以blink.elf为例
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;adapter speed 5000&quot;</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;program blink.elf verify reset exit&quot;</span>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>openocd<span class="w"> </span>-f<span class="w"> </span>interface/cmsis-dap.cfg<span class="w"> </span>-c<span class="w"> </span><span class="s2">"adapter speed 5000"</span><span class="w"> </span>-f<span class="w"> </span>target/rp2040.cfg<span class="w"> </span>-s<span class="w"> </span>tcl<span class="w"> </span>-c<span class="w"> </span><span class="s2">"program blink.elf verify reset exit"</span>
 </span></code></pre></div></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
