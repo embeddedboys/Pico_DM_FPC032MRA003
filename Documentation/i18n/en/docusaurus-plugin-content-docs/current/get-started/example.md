@@ -5,9 +5,13 @@ slug: "/get-started/example"
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-Pico DM FPC032MRA003 is a display add-on for Raspberry Pi Pico. It combines a 480 × 320 screen with resistive touch and exposes GPIO for peripherals. It is intended for LVGL experiments and other embedded graphical applications.
+## About this product {#_1}
 
-<img src={useBaseUrl('/assets/dm_fpc032mra003_1-doc.webp')} alt="Pico display running a hardware monitoring dashboard" width="1920" height="1080" loading="lazy" decoding="async" />
+<img src={useBaseUrl('/img/fpc032-display-concept.svg')} alt="AI anime-style sketch of a Raspberry Pi Pico connected to an LCD display add-on; illustration, not a photo" width="960" height="640" loading="lazy" decoding="async" />
+
+*Simple anime-style illustration inspired by the real hardware, not a product photo.*
+
+Pico DM FPC032MRA003 is a display add-on for Raspberry Pi Pico. It combines a 480 × 320 screen with resistive touch and exposes GPIO for peripherals. It is intended for LVGL experiments and other embedded graphical applications.
 
 See the [display and touch overview](../index.md) or [get started](_index.md).
 

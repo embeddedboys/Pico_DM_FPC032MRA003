@@ -7,7 +7,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## 关于本产品 {#_1}
 
-<img src={useBaseUrl('/assets/dm_fpc032mra003_1-doc.webp')} alt="模组屏幕显示 CPU、内存、磁盘和网络监控界面" width="1920" height="1080" loading="lazy" decoding="async" />
+<img src={useBaseUrl('/img/fpc032-display-concept.svg')} alt="AI 动漫风简图：树莓派 Pico 核心板连接一块带 LCD 的显示扩展板；示意图，非实物照片" width="960" height="640" loading="lazy" decoding="async" />
+
+*参考实物外观绘制的动漫风示意图，不是产品实拍。*
 
 **Pico_DM_FPC032MRA003** 是基于树莓派 Pico 核心板设计的一款低成本显示拓展板，可用来学习、评估、开发LVGL或其他GUI应用。此拓展板同时引出了多个GPIO管脚，方便用户与其他器件通信。
 
