@@ -1,151 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" fill="none">
-  <title>Anime-style illustration based on the Pico DM FPC032MRA003 hardware photo</title>
-  <desc>A black framed 3.2-inch LCD with gold-colored board edges, four corner screws and a row of labeled GP pins, illustrated in a soft anime style. This is a schematic drawing, not a photograph.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" fill="none">
+  <title>Simple anime-style Pico display expansion illustration</title>
+  <desc>A small green Raspberry Pi Pico board connects to a larger orange-edged display expansion module with a black frame and a simple dashboard. Illustrated, not photographed.</desc>
   <defs>
-    <linearGradient id="paper" x1="123" x2="1030" y1="107" y2="773" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF5E9"/>
-      <stop offset="1" stop-color="#FCE9DD"/>
+    <linearGradient id="paper" x1="95" y1="78" x2="861" y2="569" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F1"/>
+      <stop offset="1" stop-color="#F5F1EC"/>
     </linearGradient>
-    <linearGradient id="metal" x1="221" x2="990" y1="244" y2="651" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFE1A3"/>
-      <stop offset=".5" stop-color="#F5AD61"/>
-      <stop offset="1" stop-color="#D88749"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="339" x2="865" y1="276" y2="627" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F5FBF7"/>
-      <stop offset="1" stop-color="#DCECE3"/>
-    </linearGradient>
-    <linearGradient id="pinkbar" x1="370" x2="850" y1="335" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FDB3C6"/>
-      <stop offset="1" stop-color="#EC8DAF"/>
-    </linearGradient>
-    <filter id="shadow" x="95" y="166" width="1020" height="590" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="20"/>
+    <filter id="softShadow" x="42" y="102" width="871" height="451" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
     </filter>
-    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
-      <feDropShadow dx="0" dy="5" flood-color="#744D3D" flood-opacity=".21" stdDeviation="5"/>
-    </filter>
-    <pattern id="softDots" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.3" fill="#B65C53" fill-opacity=".1"/>
-    </pattern>
   </defs>
 
-  <rect width="1200" height="860" rx="38" fill="url(#paper)"/>
-  <rect width="1200" height="860" rx="38" fill="url(#softDots)"/>
-  <circle cx="1027" cy="199" r="105" fill="#FFD8C7" fill-opacity=".39"/>
-  <circle cx="187" cy="678" r="90" fill="#D9F0DF" fill-opacity=".5"/>
-  <circle cx="989" cy="670" r="34" fill="#F5DA9E" fill-opacity=".65"/>
+  <rect width="960" height="640" rx="34" fill="url(#paper)"/>
+  <circle cx="118" cy="116" r="48" fill="#F9DFC8" fill-opacity=".5"/>
+  <circle cx="852" cy="489" r="59" fill="#E7EEE5" fill-opacity=".7"/>
+  <path d="m159 158 7 18 18 7-18 7-7 18-7-18-18-7 18-7 7-18Z" fill="#E7A878"/>
+  <path d="m829 111 5 13 13 5-13 5-5 13-5-13-13-5 13-5 5-13Z" fill="#97B99C"/>
 
-  <g stroke="#DC9983" stroke-linecap="round" stroke-width="5">
-    <path d="M115 207v31m-16-15h32M1036 367v25m-13-13h26M1044 555v28m-14-14h28M171 337v20m-10-10h20"/>
-  </g>
-  <g fill="#E78B78">
-    <circle cx="102" cy="287" r="4"/><circle cx="1085" cy="281" r="4"/><circle cx="1076" cy="593" r="3"/><circle cx="143" cy="582" r="3"/>
-  </g>
+  <ellipse cx="466" cy="477" rx="389" ry="30" fill="#5A4A40" fill-opacity=".16" filter="url(#softShadow)"/>
 
-  <path d="M162 251q0-34 34-34h808q36 0 36 36v392q0 34-35 34H199q-37 0-37-37z" transform="translate(0 17)" fill="#85583F" fill-opacity=".25" filter="url(#shadow)"/>
-
-  <g filter="url(#smallShadow)">
-    <path d="M178 237q0-27 28-27h789q30 0 30 30v402q0 28-29 28H206q-28 0-28-29z" fill="url(#metal)" stroke="#79523D" stroke-linejoin="round" stroke-width="7"/>
-    <path d="M191 244q0-14 15-14h783q17 0 17 17v383q0 15-17 15H207q-16 0-16-16z" stroke="#FFF0C6" stroke-opacity=".88" stroke-width="5"/>
-
-    <path d="M293 240v-30m25 30v-30m25 30v-30m25 30v-30" stroke="#C58448" stroke-linecap="round" stroke-width="8"/>
-    <path d="M297 234v-26m25 26v-26m25 26v-26m25 26v-26" stroke="#FFE8B7" stroke-linecap="round" stroke-width="3"/>
-
-    <rect x="242" y="254" width="683" height="350" rx="20" fill="#131313" stroke="#292522" stroke-width="10"/>
-    <rect x="258" y="269" width="651" height="322" rx="12" fill="#202321" stroke="#050606" stroke-width="4"/>
-
-    <rect x="325" y="247" width="544" height="371" rx="12" fill="url(#glass)" stroke="#555149" stroke-width="7"/>
-    <rect x="337" y="260" width="520" height="344" rx="8" stroke="#FFF" stroke-opacity=".8" stroke-width="3"/>
-
-    <rect x="340" y="264" width="514" height="51" rx="7" fill="#74C0BC"/>
-    <path d="M340 301h514v8q0 6-7 6H347q-7 0-7-6z" fill="url(#pinkbar)"/>
-    <path d="M342 271h166v30H342z" fill="#B7D9DC" fill-opacity=".76"/>
-    <path d="M508 271h174v30H508z" fill="#9BD28F" fill-opacity=".92"/>
-    <path d="M682 271h170v30H682z" fill="#A2D792"/>
-    <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-      <text x="424" y="291" fill="#536968">HWiNFO</text>
-      <text x="595" y="291" fill="#476544">HWInfo</text>
-      <text x="765" y="291" fill="#476544">HWHud</text>
-    </g>
-
-    <rect x="350" y="323" width="163" height="264" rx="11" fill="#FFFDF5" stroke="#EEA4BB" stroke-width="6"/>
-    <rect x="524" y="323" width="319" height="264" rx="11" fill="#FFFDF5" stroke="#EEA4BB" stroke-width="6"/>
-
-    <g fill="#4D5450" font-family="Arial, sans-serif">
-      <rect x="367" y="338" width="34" height="34" rx="8" fill="#DFF2EE"/>
-      <rect x="377" y="348" width="15" height="15" rx="4" fill="#70B6D6"/>
-      <text x="412" y="355" font-size="16" font-weight="700">CPU</text>
-      <text x="412" y="376" font-size="14">76% · 1.2GHz</text>
-      <path d="M366 387h131" stroke="#D4DED7" stroke-width="2"/>
-
-      <rect x="370" y="399" width="31" height="34" rx="7" fill="#E3E7FA"/>
-      <path d="m376 420 15-16m-8 19 14-15" stroke="#837FCA" stroke-linecap="round" stroke-width="4"/>
-      <text x="412" y="413" font-size="16" font-weight="700">Memory</text>
-      <text x="412" y="434" font-size="13">6.3 / 63.9 G</text>
-      <path d="M366 445h131" stroke="#D4DED7" stroke-width="2"/>
-
-      <rect x="370" y="455" width="31" height="33" rx="8" fill="#E5F4DA"/>
-      <circle cx="385" cy="471" r="10" fill="#85CB72"/>
-      <circle cx="385" cy="471" r="4" fill="#F8FFF2"/>
-      <text x="412" y="469" font-size="16" font-weight="700">Disk</text>
-      <text x="412" y="490" font-size="13">21% used</text>
-      <path d="M366 500h131" stroke="#D4DED7" stroke-width="2"/>
-
-      <rect x="370" y="510" width="31" height="41" rx="8" fill="#FFE5D7"/>
-      <path d="M378 524q8-10 16 0m-13 4q5-6 10 0m-7 5q2-3 4 0" stroke="#E89569" stroke-linecap="round" stroke-width="3"/>
-      <text x="412" y="523" font-size="15" font-weight="700">Network</text>
-      <text x="412" y="543" font-size="12">RX 12 Kbps</text>
-      <text x="412" y="560" font-size="12">TX 1 Mbps</text>
-    </g>
-
-    <g font-family="Arial, sans-serif" fill="#525A55">
-      <text x="543" y="352" font-size="15" font-weight="700">CPU  ·  Intel Xeon E5</text>
-      <rect x="545" y="367" width="277" height="192" rx="7" fill="#FBFDF9" stroke="#D4DED6" stroke-width="2"/>
-      <path d="M573 390h222M573 426h222M573 462h222M573 498h222M573 534h222M573 388v170m44-170v170m44-170v170m44-170v170m44-170v170m44-170v170" stroke="#CAD9CE" stroke-opacity=".75" stroke-width="1.5"/>
-      <path d="m575 471 37-25 36 19 39-32 39 10 34-27 33 19" stroke="#78A9D5" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
-      <g fill="#6094C2" stroke="#FFFDF5" stroke-width="3">
-        <circle cx="575" cy="471" r="7"/><circle cx="612" cy="446" r="7"/><circle cx="648" cy="465" r="7"/>
-        <circle cx="687" cy="433" r="7"/><circle cx="726" cy="443" r="7"/><circle cx="760" cy="416" r="7"/><circle cx="793" cy="435" r="7"/>
-      </g>
-      <path d="M576 568h216" stroke="#D9E4DB" stroke-width="3"/>
-      <path d="M596 568v-9m39 9v-9m39 9v-9m39 9v-9m39 9v-9m39 9v-9" stroke="#78867B" stroke-linecap="round" stroke-width="2"/>
-    </g>
-
-    <g fill="#27221F" stroke="#A76842" stroke-width="5">
-      <circle cx="206" cy="265" r="22"/><circle cx="1001" cy="265" r="22"/>
-      <circle cx="206" cy="622" r="22"/><circle cx="1001" cy="622" r="22"/>
-    </g>
-    <g stroke="#F6C680" stroke-linecap="round" stroke-width="6">
-      <path d="m197 256 18 18m0-18-18 18m786-18 18 18m0-18-18 18m-786 339 18 18m0-18-18 18m786-18 18 18m0-18-18 18"/>
-    </g>
-
-    <rect x="254" y="325" width="42" height="261" rx="7" fill="#342D2A" stroke="#E8B16B" stroke-width="4"/>
-    <g stroke="#DEA45F" stroke-width="5" stroke-linecap="round">
-      <path d="M249 343h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27"/>
-      <path d="M248 347h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27" stroke="#FFE1AA" stroke-width="2"/>
-    </g>
-    <g fill="#FFF2CD" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
-      <text x="275" y="347">GP15</text><text x="275" y="376">GP14</text><text x="275" y="405">GP13</text><text x="275" y="434">GP12</text>
-      <text x="275" y="463">GP11</text><text x="275" y="492">GP10</text><text x="275" y="521">GP9</text><text x="275" y="550">GP8</text>
-    </g>
-
-    <path d="M937 341v223" stroke="#C57F4D" stroke-linecap="round" stroke-width="3"/>
-    <text x="964" y="478" transform="rotate(-90 964 478)" fill="#754F39" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">FPC032MRA003</text>
+  <!-- A small Pico board. -->
+  <g stroke="#343B35" stroke-linejoin="round">
+    <rect x="82" y="232" width="275" height="185" rx="20" fill="#73A886" stroke-width="5"/>
+    <rect x="68" y="292" width="31" height="58" rx="8" fill="#BEC6C1" stroke-width="4"/>
+    <rect x="74" y="300" width="13" height="42" rx="3" fill="#69736C" stroke="none"/>
+    <rect x="144" y="278" width="151" height="90" rx="11" fill="#263B30" stroke-width="4"/>
+    <rect x="160" y="294" width="119" height="58" rx="7" fill="#385746" stroke="#91B59B" stroke-width="2"/>
+    <text x="220" y="320" fill="#FFFDF5" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" stroke="none">PICO</text>
+    <text x="220" y="341" fill="#D6E7D8" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">RP2040</text>
+    <path d="M121 259v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12" stroke="#D8AD67" stroke-linecap="round" stroke-width="6"/>
+    <path d="M121 390v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12" stroke="#D8AD67" stroke-linecap="round" stroke-width="6"/>
+    <circle cx="111" cy="278" r="5" fill="#E7CB91" stroke="none"/>
+    <circle cx="326" cy="370" r="5" fill="#E7CB91" stroke="none"/>
   </g>
 
-  <g transform="translate(969 678) rotate(12)">
-    <path d="m0 18 10-7 9-11 7 16 17 5-14 10-2 17-14-12-17 2 9-14z" fill="#F6C963" stroke="#AD7846" stroke-linejoin="round" stroke-width="3"/>
-    <circle cx="15" cy="18" r="3.5" fill="#FFFDF5"/>
+  <!-- Simple connection from the Pico to its display add-on. -->
+  <g stroke-linecap="round" stroke-width="6">
+    <path d="M356 281c35-24 42 5 69-13 22-14 34-5 51 8" stroke="#DA9E62"/>
+    <path d="M357 302c32-17 47 14 77-2 19-10 28 0 43 10" stroke="#8FB79B"/>
+    <path d="M357 326c38-14 49 12 80 2 17-6 30 4 40 11" stroke="#7C8FAE"/>
+    <path d="M357 349c31-7 48 15 77 8 20-5 30 2 44 10" stroke="#D9958A"/>
+    <path d="M356 372c35 3 49 19 79 12 19-4 31 7 45 13" stroke="#D4B66E"/>
   </g>
-  <g transform="translate(159 704) rotate(-14)">
-    <path d="m0 18 10-7 9-11 7 16 17 5-14 10-2 17-14-12-17 2 9-14z" fill="#8CCBA3" stroke="#5E9673" stroke-linejoin="round" stroke-width="3"/>
-    <circle cx="15" cy="18" r="3.5" fill="#FFFDF5"/>
+  <g fill="#FFF8EB" stroke="#715E50" stroke-width="3">
+    <circle cx="405" cy="276" r="5"/><circle cx="429" cy="306" r="5"/><circle cx="441" cy="333" r="5"/><circle cx="430" cy="359" r="5"/><circle cx="433" cy="384" r="5"/>
   </g>
 
-  <g fill="#765E4F" font-family="ui-monospace,monospace" letter-spacing="2">
-    <text x="223" y="763" font-size="14">PICO DM</text>
-    <text x="977" y="763" font-size="13" text-anchor="end">FPC032MRA003</text>
+  <!-- The larger display add-on. -->
+  <g stroke="#4A3930" stroke-linejoin="round">
+    <rect x="454" y="156" width="421" height="321" rx="25" fill="#EFAE74" stroke-width="5"/>
+    <rect x="468" y="170" width="393" height="293" rx="19" fill="#282827" stroke-width="4"/>
+    <rect x="487" y="189" width="355" height="255" rx="13" fill="#FFFDF7" stroke="#151A17" stroke-width="4"/>
+    <rect x="501" y="203" width="327" height="46" rx="9" fill="#83B990" stroke="none"/>
+    <circle cx="523" cy="226" r="7" fill="#FFF1CF" stroke="none"/>
+    <text x="540" y="232" fill="#24382B" font-family="Arial, sans-serif" font-size="19" font-weight="700" stroke="none">PICO DISPLAY</text>
+    <rect x="505" y="264" width="137" height="148" rx="12" fill="#F3F5EF" stroke="#D5DCD1" stroke-width="3"/>
+    <rect x="658" y="264" width="164" height="148" rx="12" fill="#F3F5EF" stroke="#D5DCD1" stroke-width="3"/>
+    <circle cx="573" cy="309" r="19" fill="#F1C788" stroke="none"/>
+    <path d="M566 307h2m11 0h2m-12 9q5 5 10 0" stroke="#684E3A" stroke-linecap="round" stroke-width="3"/>
+    <path d="M524 349h95m-95 14h67m-67 15h84" stroke="#C3CDC2" stroke-linecap="round" stroke-width="6"/>
+    <path d="M676 378v-25l24 11 19-33 24 25 19-17 35 18" stroke="#72AC83" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <path d="M676 390h130m-130-28h130m-130-28h130" stroke="#DCE3D9" stroke-width="2"/>
+    <g fill="#81B18B" stroke="#FFFDF7" stroke-width="3">
+      <circle cx="676" cy="378" r="6"/><circle cx="700" cy="364" r="6"/><circle cx="719" cy="331" r="6"/>
+      <circle cx="743" cy="356" r="6"/><circle cx="762" cy="339" r="6"/><circle cx="797" cy="357" r="6"/>
+    </g>
+    <circle cx="475" cy="179" r="8" fill="#F5DBA2"/>
+    <circle cx="854" cy="179" r="8" fill="#F5DBA2"/>
+    <circle cx="475" cy="454" r="8" fill="#F5DBA2"/>
+    <circle cx="854" cy="454" r="8" fill="#F5DBA2"/>
+    <path d="M491 459h348" stroke="#FFF6DB" stroke-width="3"/>
   </g>
-  <path d="M223 780h754" stroke="#C9A98B" stroke-opacity=".63"/>
+
+  <g fill="#65554A" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">
+    <text x="103" y="454">RASPBERRY PI</text>
+    <text x="623" y="518" text-anchor="middle">DISPLAY EXPANSION</text>
+  </g>
 </svg>
