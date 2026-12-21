@@ -12,7 +12,7 @@ const content = {
     primary: '开始上手',
     secondary: '下载演示固件',
     source: '查看项目源码',
-    concept: '原创 AI 风格概念图 · 示意渲染，非产品实拍',
+    concept: '参考实物图片生成的 AI 动漫风简图 · 示意图，非实物照片',
     specs: [
       ['3.2 英寸', 'TFT 显示屏'],
       ['480 × 320', 'LCD 分辨率'],
@@ -44,7 +44,7 @@ const content = {
     primary: 'Get started',
     secondary: 'Download demo firmware',
     source: 'View source code',
-    concept: 'Original AI concept illustration · schematic render, not a product photo',
+    concept: 'AI anime-style drawing based on the product photo · illustration, not a photo',
     specs: [
       ['3.2 inch', 'TFT display'],
       ['480 × 320', 'LCD resolution'],
@@ -99,7 +99,7 @@ export default function FpcHomepage({locale = 'zh'} = {}) {
 
         <figure className={styles.artwork}>
           <div className={styles.artFrame}>
-            <img src={asset} alt={locale === 'en' ? 'AI concept illustration of the FPC032MRA003 display add-on; schematic render, not the product itself' : 'FPC032MRA003 显示扩展板的 AI 概念图；示意渲染，非实物照片'} width="1200" height="860" fetchPriority="high" />
+            <img src={asset} alt={locale === 'en' ? 'Anime-style drawing based on the FPC032MRA003 hardware photo, with its black frame, four corner screws, labeled GPIO header and demo screen; this is not a photograph' : '参考 FPC032MRA003 实物图片绘制的动漫风简图，画有黑色边框、四角螺丝、GP 引脚与演示屏幕；非实物照片'} width="1200" height="860" fetchPriority="high" />
             <span className={styles.cornerTag}><i /> 480 × 320 · TFT</span>
           </div>
           <figcaption>{page.concept}</figcaption>
