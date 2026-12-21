@@ -5,7 +5,7 @@ slug: "/gallery"
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-查看[实机演示](index.md#_1)，了解屏幕显示效果。
+查看[新版产品首页](index.md)，了解显示模块的主要规格和功能。
 
 <span id="PCBs" />
 
