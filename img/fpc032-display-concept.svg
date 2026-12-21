@@ -1,171 +1,151 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" fill="none">
+  <title>Anime-style illustration based on the Pico DM FPC032MRA003 hardware photo</title>
+  <desc>A black framed 3.2-inch LCD with gold-colored board edges, four corner screws and a row of labeled GP pins, illustrated in a soft anime style. This is a schematic drawing, not a photograph.</desc>
   <defs>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(385 35 -30 310 625 405)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#70D59B" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#70D59B" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="backdrop" cx="0" cy="0" r="1" gradientTransform="matrix(390 0 0 325 638 412)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#376D50" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#163124" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="pcb" x1="324" x2="910" y1="203" y2="694" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#28593F"/>
-      <stop offset=".53" stop-color="#173E2B"/>
-      <stop offset="1" stop-color="#0F2E20"/>
+    <linearGradient id="paper" x1="123" x2="1030" y1="107" y2="773" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5E9"/>
+      <stop offset="1" stop-color="#FCE9DD"/>
     </linearGradient>
-    <linearGradient id="bezel" x1="401" x2="806" y1="252" y2="676" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#252D2A"/>
-      <stop offset=".4" stop-color="#070A09"/>
-      <stop offset="1" stop-color="#111715"/>
+    <linearGradient id="metal" x1="221" x2="990" y1="244" y2="651" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE1A3"/>
+      <stop offset=".5" stop-color="#F5AD61"/>
+      <stop offset="1" stop-color="#D88749"/>
     </linearGradient>
-    <linearGradient id="glass" x1="390" x2="760" y1="295" y2="640" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#14271E"/>
-      <stop offset="1" stop-color="#0D1D17"/>
+    <linearGradient id="glass" x1="339" x2="865" y1="276" y2="627" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FBF7"/>
+      <stop offset="1" stop-color="#DCECE3"/>
     </linearGradient>
-    <linearGradient id="edge" x1="308" x2="857" y1="216" y2="703" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#A4DDB5"/>
-      <stop offset="1" stop-color="#397452"/>
+    <linearGradient id="pinkbar" x1="370" x2="850" y1="335" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDB3C6"/>
+      <stop offset="1" stop-color="#EC8DAF"/>
     </linearGradient>
-    <linearGradient id="screenLine" x1="427" x2="700" y1="497" y2="511" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#79D99D"/>
-      <stop offset="1" stop-color="#64BFE1"/>
-    </linearGradient>
-    <pattern id="grid" width="34" height="34" patternTransform="rotate(-12)" patternUnits="userSpaceOnUse">
-      <path d="M0 0h34M0 0v34" stroke="#D4F4DC" stroke-opacity=".055"/>
-      <circle cx="1" cy="1" r="1.5" fill="#BFEFD0" fill-opacity=".16"/>
+    <filter id="shadow" x="95" y="166" width="1020" height="590" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
+      <feDropShadow dx="0" dy="5" flood-color="#744D3D" flood-opacity=".21" stdDeviation="5"/>
+    </filter>
+    <pattern id="softDots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.3" fill="#B65C53" fill-opacity=".1"/>
     </pattern>
-    <filter id="shadow" x="104" y="111" width="1005" height="707" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="19"/>
-    </filter>
-    <filter id="chipShadow" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
-      <feDropShadow dx="0" dy="7" flood-color="#07150D" flood-opacity=".65" stdDeviation="7"/>
-    </filter>
-    <filter id="pinShadow" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
-      <feDropShadow dx="0" dy="3" flood-color="#06130A" flood-opacity=".54" stdDeviation="2"/>
-    </filter>
   </defs>
 
-  <rect width="1200" height="860" rx="36" fill="#10251A"/>
-  <rect width="1200" height="860" rx="36" fill="url(#backdrop)"/>
-  <rect width="1200" height="860" rx="36" fill="url(#grid)"/>
-  <rect width="1200" height="860" rx="36" fill="url(#glow)"/>
+  <rect width="1200" height="860" rx="38" fill="url(#paper)"/>
+  <rect width="1200" height="860" rx="38" fill="url(#softDots)"/>
+  <circle cx="1027" cy="199" r="105" fill="#FFD8C7" fill-opacity=".39"/>
+  <circle cx="187" cy="678" r="90" fill="#D9F0DF" fill-opacity=".5"/>
+  <circle cx="989" cy="670" r="34" fill="#F5DA9E" fill-opacity=".65"/>
 
-  <g stroke="#B0E5C0" stroke-opacity=".5" stroke-width="2">
-    <path d="M66 132V78h54M1080 78h54v54M66 714v54h54M1080 768h54v-54"/>
-    <path d="M86 236h120q26 0 26 26v30m754-37v-29q0-23 23-23h87M94 629h137q28 0 28 29v35m756-23v-27q0-26 26-26h83"/>
-    <circle cx="232" cy="293" r="6" fill="#93DFA9" stroke="none"/>
-    <circle cx="997" cy="225" r="5" fill="#93DFA9" stroke="none"/>
-    <circle cx="259" cy="693" r="5" fill="#93DFA9" stroke="none"/>
-    <circle cx="1015" cy="642" r="6" fill="#93DFA9" stroke="none"/>
+  <g stroke="#DC9983" stroke-linecap="round" stroke-width="5">
+    <path d="M115 207v31m-16-15h32M1036 367v25m-13-13h26M1044 555v28m-14-14h28M171 337v20m-10-10h20"/>
   </g>
-
-  <path d="m265 174 692 0 91 91v430l-90 89H263l-95-90V267z" transform="translate(0 11)" fill="#030805" opacity=".74" filter="url(#shadow)"/>
-  <path d="m251 164 704 0 91 91v430l-89 88H247l-92-89V254z" fill="url(#pcb)" stroke="url(#edge)" stroke-width="3"/>
-  <path d="m251 164 704 0 91 91v430l-89 88H247l-92-89V254z" fill="url(#grid)" opacity=".85"/>
-  <path d="M253 179h695l83 82v418l-82 80H250l-80-79V260z" stroke="#D2EDDA" stroke-opacity=".3"/>
-  <g stroke="#B5DBBF" stroke-opacity=".47" stroke-width="2">
-    <circle cx="208" cy="222" r="17" fill="#0C2116"/><circle cx="208" cy="222" r="8" fill="#9EAA9D"/>
-    <circle cx="960" cy="222" r="17" fill="#0C2116"/><circle cx="960" cy="222" r="8" fill="#9EAA9D"/>
-    <circle cx="209" cy="681" r="17" fill="#0C2116"/><circle cx="209" cy="681" r="8" fill="#9EAA9D"/>
-    <circle cx="958" cy="681" r="17" fill="#0C2116"/><circle cx="958" cy="681" r="8" fill="#9EAA9D"/>
+  <g fill="#E78B78">
+    <circle cx="102" cy="287" r="4"/><circle cx="1085" cy="281" r="4"/><circle cx="1076" cy="593" r="3"/><circle cx="143" cy="582" r="3"/>
   </g>
 
-  <g stroke="#5DA278" stroke-opacity=".72" stroke-width="2">
-    <path d="M226 283h35v19h21m-55 47h40v-20h34m-61 76h67m-92 57h49v19h24m-60 49h31v-18h24M922 303h-47v-20h-31m76 65h-63v17h-28m87 42h-48m92 49h-51v19h-31m91 40h-39v-20h-29"/>
-    <path d="M313 188v35h25m55-56v26h26m67-26v40h22m74-40v27h28m81-28v38h22m77-38v29h31m68-29v40h25M317 708v-36h39m63 57v-29h30m61 28v-40h37m60 41v-27h31m68 27v-41h36m75 42v-31h34m68 30v-39h25"/>
-  </g>
+  <path d="M162 251q0-34 34-34h808q36 0 36 36v392q0 34-35 34H199q-37 0-37-37z" transform="translate(0 17)" fill="#85583F" fill-opacity=".25" filter="url(#shadow)"/>
 
-  <g fill="#A8DDB6" fill-opacity=".79">
-    <circle cx="284" cy="303" r="4"/><circle cx="301" cy="350" r="4"/><circle cx="331" cy="386" r="4"/>
-    <circle cx="884" cy="282" r="4"/><circle cx="850" cy="365" r="4"/><circle cx="873" cy="405" r="4"/>
-    <circle cx="356" cy="671" r="4"/><circle cx="410" cy="729" r="4"/><circle cx="522" cy="716" r="4"/>
-    <circle cx="828" cy="672" r="4"/><circle cx="795" cy="724" r="4"/><circle cx="901" cy="655" r="4"/>
-  </g>
+  <g filter="url(#smallShadow)">
+    <path d="M178 237q0-27 28-27h789q30 0 30 30v402q0 28-29 28H206q-28 0-28-29z" fill="url(#metal)" stroke="#79523D" stroke-linejoin="round" stroke-width="7"/>
+    <path d="M191 244q0-14 15-14h783q17 0 17 17v383q0 15-17 15H207q-16 0-16-16z" stroke="#FFF0C6" stroke-opacity=".88" stroke-width="5"/>
 
-  <g filter="url(#chipShadow)">
-    <rect x="248" y="339" width="113" height="127" rx="10" fill="#0E2518" stroke="#7ABC8D" stroke-width="2"/>
-    <rect x="265" y="356" width="79" height="91" rx="6" fill="#172D20" stroke="#53775B"/>
-    <path d="M275 369h18m-18 9h38m-38 9h29m-29 9h35m-35 9h22m-22 9h31m-31 9h26" stroke="#87D69F" stroke-opacity=".8" stroke-width="2"/>
-    <path d="M256 329v10m20-10v10m20-10v10m20-10v10m20-10v10m20-10v10M256 466v10m20-10v10m20-10v10m20-10v10m20-10v10m20-10v10" stroke="#D1AE67" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <g filter="url(#chipShadow)">
-    <rect x="833" y="330" width="96" height="88" rx="9" fill="#101B16" stroke="#7DB78B" stroke-width="2"/>
-    <rect x="847" y="344" width="68" height="59" rx="5" fill="#1D2922" stroke="#69786D"/>
-    <path d="M856 355h50m-50 9h34m-34 9h44m-44 9h27m-27 9h39" stroke="#BAC9BC" stroke-opacity=".78" stroke-width="2"/>
-    <path d="M839 322v8m18-8v8m18-8v8m18-8v8m18-8v8m-90 88v8m18-8v8m18-8v8m18-8v8m18-8v8m-104-70h-8m8 18h-8m8 18h-8m8 18h-8m98-54h-8m8 18h-8m8 18h-8m8 18h-8" stroke="#D2AF68" stroke-width="3" stroke-linecap="round"/>
-  </g>
-  <g fill="#E2C88A" stroke="#AF8A4D" stroke-width="1.5">
-    <rect x="750" y="333" width="40" height="25" rx="4"/><rect x="750" y="370" width="40" height="25" rx="4"/><rect x="754" y="429" width="44" height="24" rx="4"/>
-    <rect x="773" y="488" width="47" height="23" rx="4"/><rect x="350" y="493" width="57" height="25" rx="4"/>
-    <rect x="379" y="213" width="52" height="23" rx="4"/><rect x="469" y="218" width="43" height="22" rx="4"/>
-    <rect x="751" y="217" width="49" height="24" rx="4"/>
-  </g>
-  <g stroke="#B4C9BA" stroke-width="2">
-    <path d="M759 339v13m9-13v13m9-13v13m-18 24v13m9-13v13m9-13v13m-14 46v12m10-12v12m-12 35v12m10-12v12m-418-28v13m13-13v13m12-13v13m52-294v11m13-11v11m11-11v11m290-7v12m12-12v12m11-12v12"/>
-  </g>
+    <path d="M293 240v-30m25 30v-30m25 30v-30m25 30v-30" stroke="#C58448" stroke-linecap="round" stroke-width="8"/>
+    <path d="M297 234v-26m25 26v-26m25 26v-26m25 26v-26" stroke="#FFE8B7" stroke-linecap="round" stroke-width="3"/>
 
-  <g transform="translate(365 238)" filter="url(#shadow)" opacity=".8">
-    <rect x="0" y="0" width="470" height="340" rx="27" fill="#020403"/>
-  </g>
-  <g>
-    <rect x="350" y="216" width="500" height="361" rx="29" fill="#07100B" stroke="#A4D8B2" stroke-opacity=".74" stroke-width="4"/>
-    <rect x="360" y="226" width="480" height="341" rx="24" fill="url(#bezel)" stroke="#313B35" stroke-width="3"/>
-    <rect x="378" y="244" width="444" height="305" rx="14" fill="#050807" stroke="#536057" stroke-opacity=".7" stroke-width="2"/>
-    <rect x="392" y="258" width="416" height="277" rx="8" fill="url(#glass)"/>
-    <path d="M392 266a8 8 0 0 1 8-8h400a8 8 0 0 1 8 8v43H392z" fill="#173B27"/>
-    <circle cx="411" cy="284" r="5" fill="#86E3A3"/>
-    <circle cx="425" cy="284" r="5" fill="#E7C06D"/>
-    <circle cx="439" cy="284" r="5" fill="#90D0E0"/>
-    <text x="457" y="290" fill="#E7F4EA" font-family="Inter,ui-sans-serif,system-ui,sans-serif" font-size="17" font-weight="650">PICO DM / DISPLAY</text>
-    <text x="780" y="289" fill="#AFCCB6" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">480 × 320</text>
+    <rect x="242" y="254" width="683" height="350" rx="20" fill="#131313" stroke="#292522" stroke-width="10"/>
+    <rect x="258" y="269" width="651" height="322" rx="12" fill="#202321" stroke="#050606" stroke-width="4"/>
 
-    <rect x="410" y="325" width="150" height="81" rx="8" fill="#142920" stroke="#365842"/>
-    <text x="426" y="346" fill="#A4C5AD" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="650" letter-spacing=".9">TOUCH INPUT</text>
-    <circle cx="439" cy="377" r="11" fill="#25583A" stroke="#69CF8A" stroke-width="2"/>
-    <circle cx="439" cy="377" r="3" fill="#ACF3BD"/>
-    <path d="M459 366h83m-83 12h66m-66 12h74" stroke="#8EA996" stroke-opacity=".72" stroke-linecap="round" stroke-width="3"/>
+    <rect x="325" y="247" width="544" height="371" rx="12" fill="url(#glass)" stroke="#555149" stroke-width="7"/>
+    <rect x="337" y="260" width="520" height="344" rx="8" stroke="#FFF" stroke-opacity=".8" stroke-width="3"/>
 
-    <rect x="576" y="325" width="208" height="81" rx="8" fill="#142920" stroke="#365842"/>
-    <text x="591" y="346" fill="#A4C5AD" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="650" letter-spacing=".9">DISPLAY STATUS</text>
-    <path d="M594 381c17 0 18-19 34-19s18 21 35 21 18-17 37-17 15 13 31 13 18-20 34-20 18 9 33 9" stroke="url(#screenLine)" stroke-linecap="round" stroke-width="3"/>
-    <path d="M594 390h176" stroke="#779281" stroke-opacity=".38" stroke-width="1"/>
-    <g fill="#829B88">
-      <circle cx="594" cy="378" r="2"/><circle cx="631" cy="362" r="2"/><circle cx="668" cy="383" r="2"/><circle cx="703" cy="366" r="2"/><circle cx="748" cy="361" r="2"/>
+    <rect x="340" y="264" width="514" height="51" rx="7" fill="#74C0BC"/>
+    <path d="M340 301h514v8q0 6-7 6H347q-7 0-7-6z" fill="url(#pinkbar)"/>
+    <path d="M342 271h166v30H342z" fill="#B7D9DC" fill-opacity=".76"/>
+    <path d="M508 271h174v30H508z" fill="#9BD28F" fill-opacity=".92"/>
+    <path d="M682 271h170v30H682z" fill="#A2D792"/>
+    <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="424" y="291" fill="#536968">HWiNFO</text>
+      <text x="595" y="291" fill="#476544">HWInfo</text>
+      <text x="765" y="291" fill="#476544">HWHud</text>
     </g>
 
-    <text x="411" y="438" fill="#9DB9A4" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="650" letter-spacing="1.3">INTERFACE</text>
-    <rect x="411" y="451" width="112" height="47" rx="7" fill="#1D3A27" stroke="#45694D"/>
-    <rect x="534" y="451" width="112" height="47" rx="7" fill="#15322A" stroke="#405F4F"/>
-    <rect x="657" y="451" width="126" height="47" rx="7" fill="#202D22" stroke="#596043"/>
-    <text x="425" y="470" fill="#A8C5AC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">LCD</text>
-    <text x="425" y="487" fill="#F0F8F0" font-family="ui-monospace,monospace" font-size="12" font-weight="650">480 × 320</text>
-    <text x="548" y="470" fill="#A8C5AC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">BUS</text>
-    <text x="548" y="487" fill="#F0F8F0" font-family="ui-monospace,monospace" font-size="12" font-weight="650">8080 / PIO</text>
-    <text x="671" y="470" fill="#A8C5AC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">TOUCH</text>
-    <text x="671" y="487" fill="#F0F8F0" font-family="ui-monospace,monospace" font-size="12" font-weight="650">RESISTIVE</text>
-    <text x="412" y="519" fill="#80A389" font-family="ui-monospace,monospace" font-size="10">01  /  R61581 LCD + TSC2007 TOUCH</text>
+    <rect x="350" y="323" width="163" height="264" rx="11" fill="#FFFDF5" stroke="#EEA4BB" stroke-width="6"/>
+    <rect x="524" y="323" width="319" height="264" rx="11" fill="#FFFDF5" stroke="#EEA4BB" stroke-width="6"/>
 
-    <path d="M351 324h8m-8 28h8m-8 28h8m-8 28h8m-8 28h8m-8 28h8m-8 28h8m-8 28h8M841 324h9m-9 28h9m-9 28h9m-9 28h9m-9 28h9m-9 28h9m-9 28h9m-9 28h9" stroke="#BDCABF" stroke-linecap="round" stroke-width="2"/>
-    <circle cx="371" cy="237" r="3" fill="#94D6A5"/>
-    <circle cx="829" cy="237" r="3" fill="#94D6A5"/>
-    <circle cx="371" cy="556" r="3" fill="#94D6A5"/>
-    <circle cx="829" cy="556" r="3" fill="#94D6A5"/>
+    <g fill="#4D5450" font-family="Arial, sans-serif">
+      <rect x="367" y="338" width="34" height="34" rx="8" fill="#DFF2EE"/>
+      <rect x="377" y="348" width="15" height="15" rx="4" fill="#70B6D6"/>
+      <text x="412" y="355" font-size="16" font-weight="700">CPU</text>
+      <text x="412" y="376" font-size="14">76% · 1.2GHz</text>
+      <path d="M366 387h131" stroke="#D4DED7" stroke-width="2"/>
+
+      <rect x="370" y="399" width="31" height="34" rx="7" fill="#E3E7FA"/>
+      <path d="m376 420 15-16m-8 19 14-15" stroke="#837FCA" stroke-linecap="round" stroke-width="4"/>
+      <text x="412" y="413" font-size="16" font-weight="700">Memory</text>
+      <text x="412" y="434" font-size="13">6.3 / 63.9 G</text>
+      <path d="M366 445h131" stroke="#D4DED7" stroke-width="2"/>
+
+      <rect x="370" y="455" width="31" height="33" rx="8" fill="#E5F4DA"/>
+      <circle cx="385" cy="471" r="10" fill="#85CB72"/>
+      <circle cx="385" cy="471" r="4" fill="#F8FFF2"/>
+      <text x="412" y="469" font-size="16" font-weight="700">Disk</text>
+      <text x="412" y="490" font-size="13">21% used</text>
+      <path d="M366 500h131" stroke="#D4DED7" stroke-width="2"/>
+
+      <rect x="370" y="510" width="31" height="41" rx="8" fill="#FFE5D7"/>
+      <path d="M378 524q8-10 16 0m-13 4q5-6 10 0m-7 5q2-3 4 0" stroke="#E89569" stroke-linecap="round" stroke-width="3"/>
+      <text x="412" y="523" font-size="15" font-weight="700">Network</text>
+      <text x="412" y="543" font-size="12">RX 12 Kbps</text>
+      <text x="412" y="560" font-size="12">TX 1 Mbps</text>
+    </g>
+
+    <g font-family="Arial, sans-serif" fill="#525A55">
+      <text x="543" y="352" font-size="15" font-weight="700">CPU  ·  Intel Xeon E5</text>
+      <rect x="545" y="367" width="277" height="192" rx="7" fill="#FBFDF9" stroke="#D4DED6" stroke-width="2"/>
+      <path d="M573 390h222M573 426h222M573 462h222M573 498h222M573 534h222M573 388v170m44-170v170m44-170v170m44-170v170m44-170v170m44-170v170" stroke="#CAD9CE" stroke-opacity=".75" stroke-width="1.5"/>
+      <path d="m575 471 37-25 36 19 39-32 39 10 34-27 33 19" stroke="#78A9D5" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <g fill="#6094C2" stroke="#FFFDF5" stroke-width="3">
+        <circle cx="575" cy="471" r="7"/><circle cx="612" cy="446" r="7"/><circle cx="648" cy="465" r="7"/>
+        <circle cx="687" cy="433" r="7"/><circle cx="726" cy="443" r="7"/><circle cx="760" cy="416" r="7"/><circle cx="793" cy="435" r="7"/>
+      </g>
+      <path d="M576 568h216" stroke="#D9E4DB" stroke-width="3"/>
+      <path d="M596 568v-9m39 9v-9m39 9v-9m39 9v-9m39 9v-9m39 9v-9" stroke="#78867B" stroke-linecap="round" stroke-width="2"/>
+    </g>
+
+    <g fill="#27221F" stroke="#A76842" stroke-width="5">
+      <circle cx="206" cy="265" r="22"/><circle cx="1001" cy="265" r="22"/>
+      <circle cx="206" cy="622" r="22"/><circle cx="1001" cy="622" r="22"/>
+    </g>
+    <g stroke="#F6C680" stroke-linecap="round" stroke-width="6">
+      <path d="m197 256 18 18m0-18-18 18m786-18 18 18m0-18-18 18m-786 339 18 18m0-18-18 18m786-18 18 18m0-18-18 18"/>
+    </g>
+
+    <rect x="254" y="325" width="42" height="261" rx="7" fill="#342D2A" stroke="#E8B16B" stroke-width="4"/>
+    <g stroke="#DEA45F" stroke-width="5" stroke-linecap="round">
+      <path d="M249 343h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27"/>
+      <path d="M248 347h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27m27 29h-27" stroke="#FFE1AA" stroke-width="2"/>
+    </g>
+    <g fill="#FFF2CD" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+      <text x="275" y="347">GP15</text><text x="275" y="376">GP14</text><text x="275" y="405">GP13</text><text x="275" y="434">GP12</text>
+      <text x="275" y="463">GP11</text><text x="275" y="492">GP10</text><text x="275" y="521">GP9</text><text x="275" y="550">GP8</text>
+    </g>
+
+    <path d="M937 341v223" stroke="#C57F4D" stroke-linecap="round" stroke-width="3"/>
+    <text x="964" y="478" transform="rotate(-90 964 478)" fill="#754F39" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">FPC032MRA003</text>
   </g>
 
-  <g filter="url(#chipShadow)">
-    <rect x="304" y="290" width="25" height="58" rx="5" fill="#D0B06E"/>
-    <rect x="309" y="294" width="15" height="50" rx="3" fill="#2A4934"/>
-    <path d="M311 300h11m-11 8h11m-11 8h11m-11 8h11m-11 8h11" stroke="#C39E57" stroke-width="2"/>
-    <rect x="861" y="465" width="26" height="55" rx="5" fill="#C8AD70"/>
-    <rect x="866" y="469" width="16" height="47" rx="3" fill="#203B29"/>
-    <path d="M868 475h12m-12 8h12m-12 8h12m-12 8h12m-12 8h12" stroke="#CFAD67" stroke-width="2"/>
+  <g transform="translate(969 678) rotate(12)">
+    <path d="m0 18 10-7 9-11 7 16 17 5-14 10-2 17-14-12-17 2 9-14z" fill="#F6C963" stroke="#AD7846" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="15" cy="18" r="3.5" fill="#FFFDF5"/>
+  </g>
+  <g transform="translate(159 704) rotate(-14)">
+    <path d="m0 18 10-7 9-11 7 16 17 5-14 10-2 17-14-12-17 2 9-14z" fill="#8CCBA3" stroke="#5E9673" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="15" cy="18" r="3.5" fill="#FFFDF5"/>
   </g>
 
-  <g fill="#B7DCC0" font-family="ui-monospace,monospace" letter-spacing="2">
-    <text x="202" y="758" font-size="14">PICO DM</text>
-    <text x="1000" y="758" font-size="13" text-anchor="end">FPC032MRA003</text>
+  <g fill="#765E4F" font-family="ui-monospace,monospace" letter-spacing="2">
+    <text x="223" y="763" font-size="14">PICO DM</text>
+    <text x="977" y="763" font-size="13" text-anchor="end">FPC032MRA003</text>
   </g>
-  <path d="M202 776h795" stroke="#7FA589" stroke-opacity=".39"/>
-  <circle cx="202" cy="776" r="3" fill="#88D89D"/>
-  <circle cx="997" cy="776" r="3" fill="#88D89D"/>
+  <path d="M223 780h754" stroke="#C9A98B" stroke-opacity=".63"/>
 </svg>
