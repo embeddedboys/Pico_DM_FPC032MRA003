@@ -1,9 +1,14 @@
-<!--
+---
+title: "说明"
+slug: "/porting/note"
+---
+
+{/*
  Copyright (c) 2024 IotaHydrae(writeforever@foxmail.com)
  
  This software is released under the MIT License.
  https://opensource.org/licenses/MIT
--->
+*/}
 
 本章节将讨论有关于本产品的移植过程，例如是如何移植到树莓派Pico或者Linux、ESP32等平台，分小节讨论。
 
@@ -13,17 +18,17 @@
 
 首批提上日程的开发板如下：
 
-## Pico
+## Pico {#pico}
 
 - [x] Raspberry Pi Pico
 
-## Linux
+## Linux {#linux}
 
 - [ ] Luckfox Pico
 - [ ] Luckfox Pico Max
 - [ ] Milk-V Duo
 
-## ESP32
+## ESP32 {#esp32}
 
 - [ ] WalnutPi 核桃派PicoW ESP32-S3
 - [ ] ESP32 S3 Dev Board A

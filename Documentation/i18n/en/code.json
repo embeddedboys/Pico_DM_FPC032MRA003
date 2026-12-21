@@ -1,0 +1,5 @@
+{
+  "fpc.search.label": {"message": "Search docs"},
+  "fpc.search.loading": {"message": "Loading search…"},
+  "fpc.search.error": {"message": "Search could not load. Please refresh the page."}
+}

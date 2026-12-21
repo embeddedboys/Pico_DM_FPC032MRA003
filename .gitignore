@@ -1,1 +1,4 @@
-.venv/
+/Documentation/node_modules/
+/Documentation/.docusaurus/
+/Documentation/build/
+/Documentation/static/assets/

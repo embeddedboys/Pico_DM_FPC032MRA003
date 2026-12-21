@@ -1,5 +1,9 @@
-# The MIT License
-------
+---
+title: "许可证"
+slug: "/license"
+---
+
+## The MIT License {#the-mit-license}
 
 Copyright (c) 2024 embeddedboys developers
 

@@ -1,28 +1,43 @@
-<!--
- Copyright 2024 embeddedboys developers.
- SPDX-License-Identifier: MIT
--->
+---
+title: "快速上手"
+slug: "/get-started"
+---
 
-# <h1 align="center">快速上手</h1>
+<span id="_1" />
 
-## <h2>介绍</h2>
+先[选择兼容的 Pico 核心板](core-board.md)，再[烧录测试固件](firmware.md#uf2)验证屏幕与触摸。
 
-默认发货配置：
+## 介绍 {#_2}
 
-可选购配件：
+初次使用请先阅读[版型介绍](./example/)，了解屏幕和触摸规格。
 
-可能需要自己准备的配件：
+## 引脚分布图 {#_3}
 
-##  <h2 align="center">引脚分布图</h2>
+查看[核心板引脚分布与选型说明](core-board.md#_1)。
 
-##  <h2 align="center">发货清单</h2>
+## 发货清单 {#_4}
 
-##  <h2 align="center">功能测试</h2>
+默认配置不含核心板，可单独选购或自行准备。配件见[准备事项](preparations.md)。
 
-##  <h2 align="center">串口调试</h2>
+## 功能测试 {#_5}
 
-##  <h2 align="center">硬件资料</h2>
+[下载测试固件](firmware.md#_1)，按 [UF2 烧录步骤](firmware.md#uf2)操作。
 
-##  <h2 align="center">软件资料</h2>
+## 串口调试 {#_6}
 
-##  <h2 align="center">配件说明</h2>
+需要查看启动日志时，请参照[串口调试](uart-debug.md)接线并设置波特率。
+
+## 硬件资料 {#_7}
+
+- [原理图](../hardware/schematic.md)
+- [PCB 工程](../hardware/pcb.md)
+- [物料清单（BOM）](../hardware/bom.md)
+- [芯片手册](../hardware/datasheets.md)
+
+## 软件资料 {#_8}
+
+参考[开发环境搭建](../env-setup/index.md)和[工程选择](../env-setup/project.md)。
+
+## 配件说明 {#_9}
+
+使用自备核心板时，确认引脚布局与官方 Pico 一致，并遵循[安装方向和拆卸说明](core-board.md#_3)。

@@ -1,20 +1,11 @@
 ---
 title: "核心板的选择（必读）"
-description: ""
-summary: ""
-date: 2024-03-12T10:10:16Z
-lastmod: 2024-03-12T10:10:16Z
-draft: false
-weight: 103
-toc: true
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
+slug: "/get-started/core-board"
 ---
 
-## 说明
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+## 说明 {#_1}
 
 我们默认不提供核心板，主要有如下几个原因：
 
@@ -22,43 +13,41 @@ seo:
 - 用户自行选择可增加灵活性
 - 规格不同，不一定符合用户需求
 
-!!! danger "危险"
+:::danger[危险]
 
-    在选购Pico核心板时，一定要注意核心板的引脚分布是否与官方一致，
-    否则可能会损坏显示屏模组和核心板。
+在选购Pico核心板时，一定要注意核心板的引脚分布是否与官方一致，
+否则可能会损坏显示屏模组和核心板。
+
+:::
 
 官方版本引脚分布图如下：
 
-<figure markdown="span">
-  ![Image title](../assets/pico-r3-pinout.png){ loading=lazy }
+<figure>
+  <img src={useBaseUrl('/assets/pico-r3-pinout.png')} alt="树莓派 Pico 官方引脚分布图" loading="lazy" decoding="async" />
   <figcaption>若图片过小可鼠标右键新标签页打开图</figcaption>
 </figure>
 
-<figure markdown="span">
-  ![Image title](../assets/pico.jpg){ width="300" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico.jpg')} alt="树莓派 Pico 核心板实物" width="300" loading="lazy" decoding="async" />
 
-## 核心板的焊接
+## 核心板的焊接 {#_2}
 
 如果您自行准备核心板，那么在焊接排针的时候，应该以排针向下的方式焊接。
 
-在焊接核心板排针的时候，可能会因对齐问题导致排针焊歪，此时可以使用如下3D打印模型辅助：[pico-soldering-jig.stl](http://embeddedboys.com/uploads/pico-soldering-jig.stl)
+在焊接核心板排针的时候，可能会因对齐问题导致排针焊歪，此时可以使用如下3D打印模型辅助：[pico-soldering-jig.stl](https://embeddedboys.com/uploads/pico-soldering-jig.stl)
 
-<figure markdown="span">
-  ![Image title](../assets/pico-soldering-jig.webp){ width="480" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico-soldering-jig.webp')} alt="用于对齐 Pico 排针的 3D 打印焊接夹具" width="480" loading="lazy" decoding="async" />
 
 将排针放至孔中，再放上Pico，就像这样：
-<figure markdown="span">
-  ![Image title](../assets/pico-on-jig.jpg){ width="480" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico-on-jig.jpg')} alt="放在焊接夹具上的 Pico 核心板和排针" width="480" loading="lazy" decoding="async" />
 然后就可以开始焊接啦
 
-!!! danger "危险"
+:::danger[危险]
 
-    不要将排针向上焊接的核心板安装到显示屏模组中！
+不要将排针向上焊接的核心板安装到显示屏模组中！
 
-## 核心板的安装与卸载
+:::
+
+## 核心板的安装与卸载 {#_3}
 
 <mark>核心板USB接口方向一定要对准电路板上丝印USB标识处</mark>，将两排排针对准排母，两边同时用力按下，注意不要按坏屏幕，另一只手可以手掌托着屏幕一侧（增大受力面积），按压至最低端无法继续前进即可。 如果核心板安装后，两侧不处于同一平面，通常有一下两个原因：
 
@@ -69,21 +58,24 @@ seo:
 
 在移除核心板时，建议使用IC起拔器，否则核心板两端受力不均会导致核心板的排针弯曲，在将其修正前无法插入模组中。
 
-!!! danger "危险"
+:::danger[危险]
 
-    错误的安装可能会损坏核心板和模组！
+错误的安装可能会损坏核心板和模组！
 
-## 核心板数据统计
+:::
+
+## 核心板数据统计 {#_4}
 我们测试了市面上绝大多数品牌的 Pico 核心板并进行了统计，最终发现，有些板子甚至无法满足正常开发工作，且大概率是使用了劣质的Flash芯片所造成的，通常表现为复位后无法正常启动。
 
 在初始阶段就应该避免这些问题，这也是本文的目的。
 
 下面我们将按照统一格式，根据推荐程度列出**经过测试**的核心板:
 
-!!! info "说明"
+:::info[说明]
 
-    并非专业测试，数值仅供参考。
+并非专业测试，数值仅供参考。
 
+:::
 
 示例格式如下：
 
@@ -99,15 +91,13 @@ seo:
 
 ------
 
-有关极限参数的疑问，请查看[性能参数/基本](/docs/performance/basic/)
+有关极限参数的疑问，请查看[超频预设及 Flash 时钟说明](../env-setup/build.md#_4)
 
-### 1. 官方版本
+### 1. 官方版本 {#1}
 
 除了接口是Micro USB，没有其他问题。如果手头上有这个的话，优先选择。
 
-<figure markdown="span">
-  ![Image title](../assets/pico-board.png){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico-board.png')} alt="树莓派 Pico 官方核心板" width="320" loading="lazy" decoding="async" />
 
 
 | 测试项    |   数值  | 
@@ -115,26 +105,22 @@ seo:
 | CPU | 单核最高420MHz 双核 416MHz |
 | Flash | 105MHz / 104MHz |
 
-### 2. 合宙 Pico 核心板
+### 2. 合宙 Pico 核心板 {#2-pico}
 
 9.9包邮的时候如果买过，可以用这个，稳定性仅次于官方。 不过现在已经完全不推荐了，已经涨价到19.9元了。
 
-<figure markdown="span">
-  ![Image title](../assets/luatos-pico.png){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/luatos-pico.png')} alt="合宙 Pico 核心板" width="320" loading="lazy" decoding="async" />
 
 | 测试项    |   数值  | 
 | --- | --- |
 | CPU | 单、双核 400MHz |
 | Flash | 100MHz |
 
-### YD-RP2040 核心板
+### YD-RP2040 核心板 {#yd-rp2040}
 
 这个核心板的成绩并不理想，如果不超频使用，还是可以考虑下的，毕竟板载了较多的东西。
 
-<figure markdown="span">
-  ![Image title](../assets/yd-rp2040.webp){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/yd-rp2040.webp')} alt="YD-RP2040 核心板" width="320" loading="lazy" decoding="async" />
 
 | 测试项    |   数值  | 
 | --- | --- |
@@ -142,26 +128,22 @@ seo:
 | Flash | 133MHz |
 
 
-### 无名科技 Pico 核心板
+### 无名科技 Pico 核心板 {#pico}
 
 稳定性跟YD-RP2040差不多，价格稍贵，颜值在线。
 
-<figure markdown="span">
-  ![Image title](../assets/wuming-pico.webp){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/wuming-pico.webp')} alt="无名科技 Pico 核心板" width="320" loading="lazy" decoding="async" />
 
 | 测试项    |   数值  | 
 | --- | --- |
 | CPU | 单、双核 266MHz |
 | Flash | 133MHz |
 
-### 官方版本国产版1
+### 官方版本国产版1 {#1_1}
 
 9.9包邮的性价比还是不错的，虽然可能会存在跟后者相同的问题，但是稳定性优于后者。
 
-<figure markdown="span">
-  ![Image title](../assets/pico-1.webp){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico-1.webp')} alt="国产版 Pico 核心板 1" width="320" loading="lazy" decoding="async" />
 
 
 | 测试项    |   数值  | 
@@ -169,13 +151,11 @@ seo:
 | CPU | 单、双核 400MHz |
 | Flash | 100MHz |
 
-### 官方版本国产版2
+### 官方版本国产版2 {#2}
 
 这个板子重复编程flash会发烫，然后过热期间rp2040无法正常启动，不排除是个例。
 
-<figure markdown="span">
-  ![Image title](../assets/pico-2.webp){ width="320" loading=lazy }
-</figure>
+<img src={useBaseUrl('/assets/pico-2.webp')} alt="国产版 Pico 核心板 2" width="320" loading="lazy" decoding="async" />
 
 
 | 测试项    |   数值  | 

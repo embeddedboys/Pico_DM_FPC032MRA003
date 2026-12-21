@@ -1,7 +1,12 @@
-<!--
+---
+title: "BOM"
+slug: "/hardware/bom"
+---
+
+{/*
  Copyright 2024 embeddedboys developers.
  SPDX-License-Identifier: MIT
--->
+*/}
 
 | 零件 | 单价（人民币￥） | 数量 |
 | --- | --- | --- |

@@ -1,28 +1,17 @@
 ---
 title: "安装依赖"
-description: ""
-summary: ""
-date: 2024-03-09T05:09:17Z
-lastmod: 2024-03-09T05:09:17Z
-draft: false
-weight: 202
-toc: true
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
+slug: "/env-setup/requirements"
 ---
 
-## 部署 pico-sdk
+## 部署 pico-sdk {#pico-sdk}
 
-### 1. 安装前置依赖
+### 1. 安装前置依赖 {#1}
 
 ```bash title="安装前置依赖"
 sudo apt install cmake ninja-build gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
 ```
 
-### 2. 下载 pico-sdk 源码
+### 2. 下载 pico-sdk 源码 {#2-pico-sdk}
 
 国内用户
 ```shell
@@ -37,7 +26,7 @@ git clone https://github.com/raspberrypi/pico-sdk/ $HOME/pico-sdk
 -------------
 
 
-### 3. 拉取 pico-sdk 子仓库代码
+### 3. 拉取 pico-sdk 子仓库代码 {#3-pico-sdk}
 
 ```shell
 cd ~/pico-sdk

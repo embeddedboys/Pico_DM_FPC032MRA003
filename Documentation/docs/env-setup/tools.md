@@ -1,26 +1,17 @@
 ---
 title: "安装工具（可选）"
-description: ""
-summary: ""
-date: 2024-03-09T06:28:44Z
-lastmod: 2024-03-09T06:28:44Z
-draft: false
-weight: 203
-toc: true
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
+slug: "/env-setup/tools"
 ---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 正所谓工欲善其事必先利其器，本文将介绍一些主流的开发工具。
 
 如果您已有习惯使用的工具，可跳过本章节。
 
-## 通用
+## 通用 {#_1}
 
-### Oh My Zsh
+### Oh My Zsh {#oh-my-zsh}
 
 强大无比的终端
 
@@ -60,7 +51,7 @@ source ~/.zshrc
 
 简单配置完成后效果如下：
 
-{{< figure src="images/powerlevel10k.png" alt="" >}}
+<img src={useBaseUrl('/assets/powerlevel10k.png')} alt="Powerlevel10k 终端主题示例" loading="lazy" decoding="async" />
 
 4. 安装插件
 
@@ -71,7 +62,7 @@ git clone https://github.com/zsh-users/zsh-autosuggestions ~/.zsh-autosuggestion
 echo "source ${(q-)PWD}/.zsh-autosuggestions/zsh-autosuggestions.zsh" >> ${ZDOTDIR:-$HOME}/.zshrc
 ```
 
-{{< figure src="images/zsh-autosuggestions.png" alt="" >}}
+<img src={useBaseUrl('/assets/zsh-autosuggestions.png')} alt="Zsh 历史命令自动建议示例" loading="lazy" decoding="async" />
 
 --------
 
@@ -82,7 +73,7 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.zsh-syntax
 echo "source ${(q-)PWD}/.zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" >> ${ZDOTDIR:-$HOME}/.zshrc
 ```
 
-{{< figure src="images/zsh-syntax.png" alt="" >}}
+<img src={useBaseUrl('/assets/zsh-syntax.png')} alt="Zsh 命令语法高亮示例" loading="lazy" decoding="async" />
 
 5. 使配置生效
 
@@ -90,7 +81,7 @@ echo "source ${(q-)PWD}/.zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" >>
 source ~/.zshrc
 ```
 
-### fzf
+### fzf {#fzf}
 
 命令行模糊查找器
 
@@ -105,18 +96,18 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 
 更多用法参考[usage](https://github.com/junegunn/fzf?tab=readme-ov-file#usage)
 
-{{< figure src="images/fzf.png" alt="" >}}
-{{< figure src="images/fzf2.png" alt="" >}}
+<img src={useBaseUrl('/assets/fzf.png')} alt="fzf 模糊查找命令历史" loading="lazy" decoding="async" />
+<img src={useBaseUrl('/assets/fzf2.png')} alt="fzf 命令历史筛选结果" loading="lazy" decoding="async" />
 
-## VScode相关
+## VScode相关 {#vscode}
 
-### clangd（未完）
+### clangd（未完） {#clangd}
 
 本项目的所有cmake工程都开启了`compile_commands.json`支持，可以使用clangd来进行代码索引
 
 **1. 打开VScode，安装clangd插件**
 
-{{< figure src="images/clangd-search-result.png" alt="" >}}
+<img src={useBaseUrl('/assets/clangd-search-result.png')} alt="VS Code 扩展搜索中的 clangd" loading="lazy" decoding="async" />
 
 **2. 安装clangd服务器**
 
@@ -124,7 +115,7 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 
 按住`ctrl+shift+p`，输入clangd，找到如下选项，回车执行
 
-{{< figure src="images/download-clangd-server.png" alt="" >}}
+<img src={useBaseUrl('/assets/download-clangd-server.png')} alt="VS Code 中的 clangd 服务器下载命令" loading="lazy" decoding="async" />
 
 此方式可能对网络环境有要求
 
@@ -135,13 +126,13 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 **3. 手动触发clangd生成代码索引**
 
 按住`ctrl+shift+p`，输入clangd，找到如下选项，回车执行
-{{< figure src="images/trigger-clangd-server.png" alt="" >}}
+<img src={useBaseUrl('/assets/trigger-clangd-server.png')} alt="VS Code 中触发 clangd 索引的命令" loading="lazy" decoding="async" />
 
 **4. 测试功能**
 
-## Pico相关
+## Pico相关 {#pico}
 
-### picotool
+### picotool {#picotool}
 
 树莓派官方开发的用于pico的工具集，可用于查看binary info，load/dump二进制等。
 
@@ -155,6 +146,9 @@ git clone https://github.com/raspberrypi/picotool
 $ picotool load blink.uf2
 Loading into Flash: [==============================]  100%
 ```
-{{< callout context="note" title="说明" icon="info-circle" >}}
+
+:::note[说明]
+
 此方法同样需要RP2040处于下载模式
-{{< /callout >}}
+
+:::

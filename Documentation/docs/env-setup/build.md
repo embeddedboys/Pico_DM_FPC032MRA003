@@ -1,18 +1,9 @@
 ---
 title: "编译及配置"
-description: ""
-summary: ""
-date: 2024-03-09T07:30:43Z
-lastmod: 2024-03-09T07:30:43Z
-draft: false
-weight: 205
-toc: true
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
+slug: "/env-setup/build"
 ---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 如果您是从github，或者gitee拉取的工程，在进行编译之前，应该先更新子模块，方式如下：
 ```shell
@@ -22,13 +13,15 @@ git submodule update --init
 此方式对网络环境有要求，子模块源来自github，可以通过代理等方式。
 我们正在尝试将子模块迁移至gitee，保证国内用户可以正常下载工程。
 
-## 编译工程
+## 编译工程 {#_1}
 
-### pico_dm_fpc032mra003_freertos
+### pico_dm_fpc032mra003_freertos {#pico_dm_fpc032mra003_freertos}
 
-!!! note "小贴士"
+:::note[小贴士]
 
-    本工程基于[pico_dm_8080_template](https://github.com/embeddedboys/pico_dm_8080_template)，这是一个基于树莓派Pico开发的针对于8080 TFT的通用型工程，只需要简单的配置，或轻量的代码开发，就能适配一个全新的组合。 同时这也是我们的主线开发工程，最新的特性都会在本工程中先进行实验。
+本工程基于[pico_dm_8080_template](https://github.com/embeddedboys/pico_dm_8080_template)，这是一个基于树莓派Pico开发的针对于8080 TFT的通用型工程，只需要简单的配置，或轻量的代码开发，就能适配一个全新的组合。 同时这也是我们的主线开发工程，最新的特性都会在本工程中先进行实验。
+
+:::
 
 根目录结构
 ```shell
@@ -124,7 +117,7 @@ openocd -f interface/cmsis-dap.cfg -c "adapter speed 5000" -f target/rp2040.cfg 
 ./scripts/deploy.sh
 ```
 
-### MicroPython
+### MicroPython {#micropython}
 
 拉取并进入工程目录
 ```bash
@@ -140,17 +133,19 @@ git checkout release/v8
 ```bash
 git checkout release/v9
 ```
-!!! warning "注意"
+:::warning[注意]
 
-    如果已经进行过编译，若切换分支，则需要在切换分支之后运行如下命令同步切换子模块版本
-    ```bash
-    git submodule update --init
-    ```
+如果已经进行过编译，若切换分支，则需要在切换分支之后运行如下命令同步切换子模块版本
+```bash
+git submodule update --init
+```
+
+:::
 
 若拉取模块过程失败则需重新执行，如果还是报错，请在对应make命令最后加上clean进行清理，然后重新执行对应命令。
 
 ```bash title="Ubuntu"
-sudo apt install cmake build-essenital gcc-arm-none-eabi -y
+sudo apt install cmake build-essential gcc-arm-none-eabi -y
 
 git submodule update --init --recursive lib/lv_bindings
 make -C ports/rp2 BOARD=PICO submodules
@@ -171,16 +166,16 @@ make -j -C ports/rp2 BOARD=PICO DISP_BOARD=PICO_DM_FPC032MRA003 USER_C_MODULES=.
 
 该参数会决定工程[lv_binding_micropython](https://github.com/embeddedboys/lv_binding_micropython)中对应的显示拓展板驱动是否启用，`lv_binding_micropython`的一个MicroPython用户模块，由LVGL官方开发，其`release/v8`或`release/v9`分支，`driver/rp2`目录下有我们编写的的拓展板驱动文件，如下图所示：
 
-<figure markdown="span">
-  ![Image title](../assets/lv_binding_micropython.png){ loading=lazy }
+<figure>
+  <img src={useBaseUrl('/assets/lv_binding_micropython.png')} alt="lv_binding_micropython 中的 RP2040 显示驱动文件" loading="lazy" decoding="async" />
   <figcaption>拓展板驱动文件并非由官方维护</figcaption>
 </figure>
 
-## 烧录
+## 烧录 {#_2}
 
-可参考[固件烧录](/docs/get-started/固件烧录/)章节，此处给出示例
+可参考[固件烧录](../get-started/firmware.md)章节，此处给出示例
 
-### UF2
+### UF2 {#uf2}
 
 按住核心板上的BOOTSEL键，然后插入USB线缆，或者在插入线缆的情况下按下RUN按键，
 此时RP2040将进入BOOTROM USB下载模式。
@@ -189,11 +184,13 @@ make -j -C ports/rp2 BOARD=PICO DISP_BOARD=PICO_DM_FPC032MRA003 USER_C_MODULES=.
 cp src/rp2040-freertos-template.uf2 /media/$USER/RPI-RP2/
 ```
 
-!!! note "说明"
+:::note[说明]
 
-    Windows 用户可右键 uf2 文件选择发送到 RPI-RP2
+Windows 用户可右键 uf2 文件选择发送到 RPI-RP2
 
-### openocd
+:::
+
+### openocd {#openocd}
 
 ```shell
 openocd -f interface/cmsis-dap.cfg -c "adapter speed 5000" -f target/rp2040.cfg -s tcl -c "program src/rp2040-freertos-template.elf verify reset exit"
@@ -204,28 +201,32 @@ openocd -f interface/cmsis-dap.cfg -c "adapter speed 10000" -f target/rp2040.cfg
 ```
 写入到`0x10000000`处地址，也就是rp2040映射Flash的地方
 
-如何制作一个picoprobe（debugprobe）调试器，可以参考[这个章节](/docs/get-started/固件烧录/#debugprobe)
+如何制作一个picoprobe（debugprobe）调试器，可以参考[这个章节](../get-started/firmware.md#debugprobe-cmsis-dap)
 
-!!! note "说明"
+:::note[说明]
 
-    WSL用户需要先将daplink连接至WSL中，可使用[usbipd](https://github.com/dorssel/usbipd-win)
+WSL用户需要先将daplink连接至WSL中，可使用[usbipd](https://github.com/dorssel/usbipd-win)
 
-## `CMakeLists.txt` 配置说明
+:::
+
+## `CMakeLists.txt` 配置说明 {#cmakeliststxt}
 
 此处列出可供用户自定义修改的选项
 
-### 是否开启超频
+### 是否开启超频 {#_3}
 ```cmake
 set(OVERCLOCK_ENABLED 0)    # 1: enable, 0: disable
 ```
 
-!!! danger "危险"
+:::danger[危险]
 
-    过度超频可能会导致核心板稳定性下降，**但并不会对本拓展板造成影响。**
+过度超频可能会导致核心板稳定性下降，**但并不会对本拓展板造成影响。**
 
-    适当的超频可以达到更流畅的运行效果，用户自行承担其风险。
+适当的超频可以达到更流畅的运行效果，用户自行承担其风险。
 
-### 超频预设
+:::
+
+### 超频预设 {#_4}
 
 ```cmake title="src/CMakeLists.txt"
 # Overclocking profiles
@@ -240,17 +241,19 @@ set(OVERCLOCK_PROFILE 1)
 
 用户可根据核心板稳定程度，自行调整超频幅度。
 
-!!! warning "注意"
+:::warning[注意]
 
-    `Flash Clock = SYS_CLK / PICO_FLASH_SPI_CLKDIV`
+`Flash Clock = SYS_CLK / PICO_FLASH_SPI_CLKDIV`
 
-    `PICO_FLASH_SPI_CLKDIV`的默认值为`2`
+`PICO_FLASH_SPI_CLKDIV`的默认值为`2`
 
-    简单来说，当CPU频率处于`266MHz`的情况下，Flash工作频率为`133MHz`
+简单来说，当CPU频率处于`266MHz`的情况下，Flash工作频率为`133MHz`
 
-    在本工程中，当CPU频率大于`266MHz`时，`PICO_FLASH_SPI_CLKDIV`自动修改为`4`，否则将超出一般`Flash`的最大工作频率限制。
+在本工程中，当CPU频率大于`266MHz`时，`PICO_FLASH_SPI_CLKDIV`自动修改为`4`，否则将超出一般`Flash`的最大工作频率限制。
 
-### LCD 相关
+:::
+
+### LCD 相关 {#lcd}
 
 可在此处配置引脚、时钟、是否启用PIO等。
 若存在缺失配置项，则表示该工程不支持调整。
@@ -271,7 +274,7 @@ set(PIO_USE_DMA   1)   # 是否启用DMA 1: use DMA, 0: not use DMA
 set(I80_BUS_WR_CLK_KHZ 40000) # 8080 LCD 写信号频率
 ```
 
-### 选择显示驱动
+### 选择显示驱动 {#_5}
 ```cmake title="src/CMakeLists.txt"
 # LCD driver type
 set(LCD_DRV_USE_ST7789  0)
@@ -282,12 +285,12 @@ set(LCD_DRV_USE_ST6201  0)
 set(LCD_DRV_USE_1P5623  0)
 ```
 
-#### 设置显示buffer大小
+#### 设置显示buffer大小 {#buffer}
 ```cmake title="src/CMakeLists.txt"
 math(EXPR MY_DISP_BUF_SIZE "${LCD_HOR_RES} * ${LCD_VER_RES} / 10")
 ```
 
-### 选择触摸驱动
+### 选择触摸驱动 {#_6}
 ```cmake title="src/CMakeLists.txt"
 # Input device driver type
 set(INDEV_DRV_USE_FT6236  0)
@@ -296,7 +299,7 @@ set(INDEV_DRV_USE_TSC2007 1)    # 启用TSC2007显示驱动
 set(INDEV_DRV_USE_GT911   0)
 ```
 
-### 配置杂项
+### 配置杂项 {#_7}
 ```cmake title="src/CMakeLists.txt"
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON) # 设置自动生成compile_commands.json
 pico_enable_stdio_usb(${PROJECT_NAME} 0)  # 设置stdio通过usb cdc输出

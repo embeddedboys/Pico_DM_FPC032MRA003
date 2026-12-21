@@ -1,20 +1,6 @@
 ---
 title: "开发环境搭建"
-description: ""
-summary: ""
-date: 2023-09-07T16:06:50+02:00
-lastmod: 2023-09-07T16:06:50+02:00
-draft: false
-menu:
-  docs:
-    parent: ""
-    identifier: "env-setup-4e0d0e0f897decc11eaad4a9193017"
-weight: 200
-toc: true
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
+slug: "/env-setup/_index"
 ---
 
+从[开发环境搭建指南](index.md)选择所需步骤。只想先测试硬件？可直接下载并[烧录预编译固件](../get-started/firmware.md#_1)。
