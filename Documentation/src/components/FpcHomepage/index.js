@@ -99,7 +99,7 @@ export default function FpcHomepage({locale = 'zh'} = {}) {
 
         <figure className={styles.artwork}>
           <div className={styles.artFrame}>
-            <img src={asset} alt={locale === 'en' ? 'Anime-style drawing based on the FPC032MRA003 hardware photo, with its black frame, four corner screws, labeled GPIO header and demo screen; this is not a photograph' : '参考 FPC032MRA003 实物图片绘制的动漫风简图，画有黑色边框、四角螺丝、GP 引脚与演示屏幕；非实物照片'} width="1200" height="860" fetchPriority="high" />
+            <img src={asset} alt={locale === 'en' ? 'Anime-style drawing of a Raspberry Pi Pico connected to an LCD display expansion board with a simple screen; illustration, not a photo' : '动漫风简图：树莓派 Pico 核心板连接一块带简易画面的 LCD 显示扩展板；示意图，非实物照片'} width="960" height="640" fetchPriority="high" />
             <span className={styles.cornerTag}><i /> 480 × 320 · TFT</span>
           </div>
           <figcaption>{page.concept}</figcaption>
