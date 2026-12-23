@@ -7,7 +7,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## About this product {#_1}
 
-<img src={useBaseUrl('/img/fpc032-display-concept.svg')} alt="AI anime-style sketch of a Raspberry Pi Pico connected to an LCD display add-on; illustration, not a photo" width="960" height="640" loading="lazy" decoding="async" />
+<img src={useBaseUrl('/img/fpc032-display-concept.svg?v=397ec3e')} alt="AI anime-style sketch of a Raspberry Pi Pico connected to an LCD display add-on; illustration, not a photo" width="960" height="640" loading="lazy" decoding="async" />
 
 *Simple anime-style illustration inspired by the real hardware, not a product photo.*
 

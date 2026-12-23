@@ -7,7 +7,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## 关于本产品 {#_1}
 
-<img src={useBaseUrl('/img/fpc032-display-concept.svg')} alt="AI 动漫风简图：树莓派 Pico 核心板连接一块带 LCD 的显示扩展板；示意图，非实物照片" width="960" height="640" loading="lazy" decoding="async" />
+<img src={useBaseUrl('/img/fpc032-display-concept.svg?v=397ec3e')} alt="AI 动漫风简图：树莓派 Pico 核心板连接一块带 LCD 的显示扩展板；示意图，非实物照片" width="960" height="640" loading="lazy" decoding="async" />
 
 *参考实物外观绘制的动漫风示意图，不是产品实拍。*
 

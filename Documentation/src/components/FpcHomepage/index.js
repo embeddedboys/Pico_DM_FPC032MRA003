@@ -72,7 +72,7 @@ const content = {
 
 export default function FpcHomepage({locale = 'zh'} = {}) {
   const page = content[locale] ?? content.zh;
-  const asset = useBaseUrl('/img/fpc032-display-concept.svg');
+  const asset = useBaseUrl('/img/fpc032-display-concept.svg?v=397ec3e');
   const pageBase = useBaseUrl('/');
   const pageLink = (path) => `${pageBase}${path.slice(1)}`;
   const getStarted = pageLink('/get-started/example/');
