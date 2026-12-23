@@ -1,79 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" fill="none">
-  <title>Simple anime-style Pico display expansion illustration</title>
-  <desc>A small green Raspberry Pi Pico board connects to a larger orange-edged display expansion module with a black frame and a simple dashboard. Illustrated, not photographed.</desc>
+  <title>Raspberry Pi Pico fitted to an LCD expansion board</title>
+  <desc>A clean anime-style product drawing showing a slim green Raspberry Pi Pico core board plugged into the back of a larger LCD expansion board.</desc>
   <defs>
-    <linearGradient id="paper" x1="95" y1="78" x2="861" y2="569" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF9F1"/>
-      <stop offset="1" stop-color="#F5F1EC"/>
-    </linearGradient>
-    <filter id="softShadow" x="42" y="102" width="871" height="451" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
+    <linearGradient id="paper" x1="72" y1="55" x2="883" y2="599" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFCF8"/><stop offset="1" stop-color="#F2F3EF"/></linearGradient>
+    <linearGradient id="pcb" x1="296" y1="151" x2="855" y2="508" gradientUnits="userSpaceOnUse"><stop stop-color="#383A37"/><stop offset="1" stop-color="#202321"/></linearGradient>
+    <linearGradient id="pico" x1="100" y1="164" x2="257" y2="478" gradientUnits="userSpaceOnUse"><stop stop-color="#83B18D"/><stop offset="1" stop-color="#619775"/></linearGradient>
+    <filter id="shadow" x="89" y="119" width="816" height="459" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="12"/></filter>
   </defs>
+  <rect width="960" height="640" rx="32" fill="url(#paper)"/>
+  <ellipse cx="508" cy="519" rx="360" ry="27" fill="#292923" fill-opacity=".15" filter="url(#shadow)"/>
 
-  <rect width="960" height="640" rx="34" fill="url(#paper)"/>
-  <circle cx="118" cy="116" r="48" fill="#F9DFC8" fill-opacity=".5"/>
-  <circle cx="852" cy="489" r="59" fill="#E7EEE5" fill-opacity=".7"/>
-  <path d="m159 158 7 18 18 7-18 7-7 18-7-18-18-7 18-7 7-18Z" fill="#E7A878"/>
-  <path d="m829 111 5 13 13 5-13 5-5 13-5-13-13-5 13-5 5-13Z" fill="#97B99C"/>
-
-  <ellipse cx="466" cy="477" rx="389" ry="30" fill="#5A4A40" fill-opacity=".16" filter="url(#softShadow)"/>
-
-  <!-- A small Pico board. -->
-  <g stroke="#343B35" stroke-linejoin="round">
-    <rect x="82" y="232" width="275" height="185" rx="20" fill="#73A886" stroke-width="5"/>
-    <rect x="68" y="292" width="31" height="58" rx="8" fill="#BEC6C1" stroke-width="4"/>
-    <rect x="74" y="300" width="13" height="42" rx="3" fill="#69736C" stroke="none"/>
-    <rect x="144" y="278" width="151" height="90" rx="11" fill="#263B30" stroke-width="4"/>
-    <rect x="160" y="294" width="119" height="58" rx="7" fill="#385746" stroke="#91B59B" stroke-width="2"/>
-    <text x="220" y="320" fill="#FFFDF5" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" stroke="none">PICO</text>
-    <text x="220" y="341" fill="#D6E7D8" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">RP2040</text>
-    <path d="M121 259v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12m22 12v-12" stroke="#D8AD67" stroke-linecap="round" stroke-width="6"/>
-    <path d="M121 390v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12m22-12v12" stroke="#D8AD67" stroke-linecap="round" stroke-width="6"/>
-    <circle cx="111" cy="278" r="5" fill="#E7CB91" stroke="none"/>
-    <circle cx="326" cy="370" r="5" fill="#E7CB91" stroke="none"/>
+  <!-- LCD expansion board, shown from the screen side. -->
+  <g stroke-linejoin="round">
+    <rect x="262" y="150" width="602" height="354" rx="16" fill="url(#pcb)" stroke="#252725" stroke-width="5"/>
+    <path d="M278 166h570v322H278z" stroke="#B79765" stroke-opacity=".75" stroke-width="2"/>
+    <rect x="302" y="184" width="522" height="286" rx="12" fill="#111413" stroke="#4A4B46" stroke-width="3"/>
+    <rect x="317" y="199" width="492" height="256" rx="7" fill="#FCFCF8" stroke="#090C0B" stroke-width="3"/>
+    <rect x="335" y="217" width="456" height="39" rx="7" fill="#E7EFE6"/>
+    <circle cx="353" cy="236" r="5" fill="#5D936C"/><path d="M369 236h93m16 0h42" stroke="#AFC7B0" stroke-linecap="round" stroke-width="5"/>
+    <rect x="337" y="273" width="118" height="163" rx="8" fill="#F0F3EE" stroke="#D9E0D8" stroke-width="2"/>
+    <circle cx="396" cy="319" r="17" fill="#EBC58C"/><path d="M390 318h2m9 0h2m-11 7q4 4 8 0" stroke="#735D48" stroke-linecap="round" stroke-width="2.5"/>
+    <path d="M356 359h80m-80 13h56m-56 13h69" stroke="#C3CEC5" stroke-linecap="round" stroke-width="5"/>
+    <rect x="470" y="273" width="319" height="163" rx="8" fill="#FAFBF8" stroke="#D9E0D8" stroke-width="2"/>
+    <path d="M493 408V301m0 107h270m-270-36h270m-270-36h270m-270-36h270" stroke="#E3E8E1" stroke-width="2"/>
+    <path d="m504 389 38-28 37 16 38-47 38 31 36-23 37 20 37-36 36 17" stroke="#6F9F7B" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <g fill="#78A684" stroke="#FAFBF8" stroke-width="3"><circle cx="504" cy="389" r="5"/><circle cx="542" cy="361" r="5"/><circle cx="579" cy="377" r="5"/><circle cx="617" cy="330" r="5"/><circle cx="655" cy="361" r="5"/><circle cx="691" cy="338" r="5"/><circle cx="728" cy="358" r="5"/><circle cx="765" cy="322" r="5"/><circle cx="801" cy="339" r="5"/></g>
+    <g fill="#F3D49B" stroke="#A98858" stroke-width="3"><circle cx="280" cy="169" r="8"/><circle cx="846" cy="169" r="8"/><circle cx="280" cy="485" r="8"/><circle cx="846" cy="485" r="8"/></g>
+    <!-- Gold header sockets visible behind the Pico board. -->
+    <rect x="240" y="204" width="29" height="240" rx="7" fill="#C9A162" stroke="#735B3B" stroke-width="3"/>
+    <path d="M247 218v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m8-196v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16m0 8v16" stroke="#F7E4B6" stroke-linecap="round" stroke-width="3"/>
   </g>
 
-  <!-- Simple connection from the Pico to its display add-on. -->
-  <g stroke-linecap="round" stroke-width="6">
-    <path d="M356 281c35-24 42 5 69-13 22-14 34-5 51 8" stroke="#DA9E62"/>
-    <path d="M357 302c32-17 47 14 77-2 19-10 28 0 43 10" stroke="#8FB79B"/>
-    <path d="M357 326c38-14 49 12 80 2 17-6 30 4 40 11" stroke="#7C8FAE"/>
-    <path d="M357 349c31-7 48 15 77 8 20-5 30 2 44 10" stroke="#D9958A"/>
-    <path d="M356 372c35 3 49 19 79 12 19-4 31 7 45 13" stroke="#D4B66E"/>
-  </g>
-  <g fill="#FFF8EB" stroke="#715E50" stroke-width="3">
-    <circle cx="405" cy="276" r="5"/><circle cx="429" cy="306" r="5"/><circle cx="441" cy="333" r="5"/><circle cx="430" cy="359" r="5"/><circle cx="433" cy="384" r="5"/>
-  </g>
-
-  <!-- The larger display add-on. -->
-  <g stroke="#4A3930" stroke-linejoin="round">
-    <rect x="454" y="156" width="421" height="321" rx="25" fill="#EFAE74" stroke-width="5"/>
-    <rect x="468" y="170" width="393" height="293" rx="19" fill="#282827" stroke-width="4"/>
-    <rect x="487" y="189" width="355" height="255" rx="13" fill="#FFFDF7" stroke="#151A17" stroke-width="4"/>
-    <rect x="501" y="203" width="327" height="46" rx="9" fill="#83B990" stroke="none"/>
-    <circle cx="523" cy="226" r="7" fill="#FFF1CF" stroke="none"/>
-    <text x="540" y="232" fill="#24382B" font-family="Arial, sans-serif" font-size="19" font-weight="700" stroke="none">PICO DISPLAY</text>
-    <rect x="505" y="264" width="137" height="148" rx="12" fill="#F3F5EF" stroke="#D5DCD1" stroke-width="3"/>
-    <rect x="658" y="264" width="164" height="148" rx="12" fill="#F3F5EF" stroke="#D5DCD1" stroke-width="3"/>
-    <circle cx="573" cy="309" r="19" fill="#F1C788" stroke="none"/>
-    <path d="M566 307h2m11 0h2m-12 9q5 5 10 0" stroke="#684E3A" stroke-linecap="round" stroke-width="3"/>
-    <path d="M524 349h95m-95 14h67m-67 15h84" stroke="#C3CDC2" stroke-linecap="round" stroke-width="6"/>
-    <path d="M676 378v-25l24 11 19-33 24 25 19-17 35 18" stroke="#72AC83" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-    <path d="M676 390h130m-130-28h130m-130-28h130" stroke="#DCE3D9" stroke-width="2"/>
-    <g fill="#81B18B" stroke="#FFFDF7" stroke-width="3">
-      <circle cx="676" cy="378" r="6"/><circle cx="700" cy="364" r="6"/><circle cx="719" cy="331" r="6"/>
-      <circle cx="743" cy="356" r="6"/><circle cx="762" cy="339" r="6"/><circle cx="797" cy="357" r="6"/>
+  <!-- Raspberry Pi Pico, fitted vertically to the rear header. -->
+  <g stroke="#304036" stroke-linejoin="round">
+    <rect x="107" y="162" width="135" height="326" rx="14" fill="url(#pico)" stroke-width="4"/>
+    <rect x="141" y="145" width="67" height="31" rx="7" fill="#C5CBC8" stroke="#59635D" stroke-width="3"/><rect x="155" y="151" width="39" height="12" rx="3" fill="#707974" stroke="none"/>
+    <!-- Two rows of Pico pin pads. -->
+    <g fill="#E4C276" stroke="#967847" stroke-width="1.5">
+      <circle cx="115" cy="197" r="4"/><circle cx="115" cy="212" r="4"/><circle cx="115" cy="227" r="4"/><circle cx="115" cy="242" r="4"/><circle cx="115" cy="257" r="4"/><circle cx="115" cy="272" r="4"/><circle cx="115" cy="287" r="4"/><circle cx="115" cy="302" r="4"/><circle cx="115" cy="317" r="4"/><circle cx="115" cy="332" r="4"/><circle cx="115" cy="347" r="4"/><circle cx="115" cy="362" r="4"/><circle cx="115" cy="377" r="4"/><circle cx="115" cy="392" r="4"/><circle cx="115" cy="407" r="4"/><circle cx="115" cy="422" r="4"/><circle cx="115" cy="437" r="4"/><circle cx="115" cy="452" r="4"/><circle cx="115" cy="467" r="4"/>
+      <circle cx="234" cy="197" r="4"/><circle cx="234" cy="212" r="4"/><circle cx="234" cy="227" r="4"/><circle cx="234" cy="242" r="4"/><circle cx="234" cy="257" r="4"/><circle cx="234" cy="272" r="4"/><circle cx="234" cy="287" r="4"/><circle cx="234" cy="302" r="4"/><circle cx="234" cy="317" r="4"/><circle cx="234" cy="332" r="4"/><circle cx="234" cy="347" r="4"/><circle cx="234" cy="362" r="4"/><circle cx="234" cy="377" r="4"/><circle cx="234" cy="392" r="4"/><circle cx="234" cy="407" r="4"/><circle cx="234" cy="422" r="4"/><circle cx="234" cy="437" r="4"/><circle cx="234" cy="452" r="4"/><circle cx="234" cy="467" r="4"/>
     </g>
-    <circle cx="475" cy="179" r="8" fill="#F5DBA2"/>
-    <circle cx="854" cy="179" r="8" fill="#F5DBA2"/>
-    <circle cx="475" cy="454" r="8" fill="#F5DBA2"/>
-    <circle cx="854" cy="454" r="8" fill="#F5DBA2"/>
-    <path d="M491 459h348" stroke="#FFF6DB" stroke-width="3"/>
+    <rect x="143" y="275" width="66" height="66" rx="6" fill="#202822" stroke="#A9B4AA" stroke-width="2"/><rect x="151" y="283" width="50" height="50" rx="3" fill="#151A17" stroke="#434B44" stroke-width="2"/>
+    <text x="176" y="313" fill="#F4F3E9" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle" stroke="none">RP2040</text>
+    <rect x="148" y="214" width="57" height="23" rx="5" fill="#5B8266" stroke="#A9C1A9" stroke-width="2"/><text x="176" y="230" fill="#F4F3E9" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle" stroke="none">PICO</text>
+    <circle cx="176" cy="376" r="7" fill="#C9AD71" stroke="#526453" stroke-width="2"/><circle cx="176" cy="418" r="7" fill="#D6D8C8" stroke="#526453" stroke-width="2"/><text x="176" y="421" fill="#526453" font-family="Arial, sans-serif" font-size="5" font-weight="700" text-anchor="middle" stroke="none">B</text>
+    <circle cx="117" cy="182" r="4" fill="#E4C276" stroke="none"/><circle cx="232" cy="182" r="4" fill="#E4C276" stroke="none"/><circle cx="117" cy="468" r="4" fill="#E4C276" stroke="none"/><circle cx="232" cy="468" r="4" fill="#E4C276" stroke="none"/>
   </g>
 
-  <g fill="#65554A" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">
-    <text x="103" y="454">RASPBERRY PI</text>
-    <text x="623" y="518" text-anchor="middle">DISPLAY EXPANSION</text>
-  </g>
 </svg>
